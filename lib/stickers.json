@@ -1,0 +1,78 @@
+{
+ "argyle-cardigan": {
+  "w": 828,
+  "h": 678
+ },
+ "blazer": {
+  "w": 678,
+  "h": 829
+ },
+ "brogues": {
+  "w": 831,
+  "h": 355
+ },
+ "cream-bag": {
+  "w": 562,
+  "h": 830
+ },
+ "jeans": {
+  "w": 430,
+  "h": 832
+ },
+ "mary-janes-black": {
+  "w": 831,
+  "h": 651
+ },
+ "mary-janes": {
+  "w": 830,
+  "h": 390
+ },
+ "navy-cardigan": {
+  "w": 832,
+  "h": 777
+ },
+ "pink-bow": {
+  "w": 827,
+  "h": 635
+ },
+ "scissors": {
+  "w": 604,
+  "h": 814
+ },
+ "slacks": {
+  "w": 519,
+  "h": 826
+ },
+ "stripe-cardigan": {
+  "w": 267,
+  "h": 355
+ },
+ "suit-jacket": {
+  "w": 596,
+  "h": 831
+ },
+ "tape": {
+  "w": 824,
+  "h": 774
+ },
+ "thread-pink": {
+  "w": 709,
+  "h": 830
+ },
+ "thread-wine": {
+  "w": 751,
+  "h": 831
+ },
+ "tie": {
+  "w": 823,
+  "h": 577
+ },
+ "white-shirt": {
+  "w": 691,
+  "h": 831
+ },
+ "white-tee": {
+  "w": 424,
+  "h": 430
+ }
+}
